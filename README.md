@@ -20,6 +20,13 @@ These are free skill folders. Supply your own files, assistant and any account a
 | [App Store Review Analysis](skills/app-store-review-analysis/SKILL.md) | Downloads recent App Store reviews from an app ID; your assistant turns them into ranked angles and test briefs | App Store app ID and countries, verified product facts and your assistant; Python 3.10+; Google Play needs a supplied export |
 | [AI Video Maker](skills/ai-video-maker/SKILL.md) | Takes an approved script to a finished story ad of about three minutes: reference images, a storyboard, a cost estimate with a spend ceiling, the scenes and the edit, with three approvals by a person | Python 3.10+, FFmpeg, and your own Replicate, Kie and ElevenLabs accounts; you pay those providers for what you generate |
 
+## Try two skills in your browser
+
+- [Try the Meta Scale Audit with sample data](https://www.rocketshiphq.com/skill-apps/meta-scale-audit/), or select your own monthly Ads Manager CSVs to generate four spend-mix charts.
+- [Build an App Store screenshot set](https://www.rocketshiphq.com/skill-apps/app-store-screenshot-studio/) from five portrait screenshots and download the finished PNGs.
+
+Both tools process your selected files in your browser.
+
 ## Use a skill
 
 1. Browse the [skills/ folder](skills/) and choose a workflow. Download its matching ZIP from [the release downloads](https://github.com/rocketshiphq/rocketship-growth-skills/releases/latest) or clone this repository.

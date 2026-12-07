@@ -1,0 +1,26 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f7f7f1; color: #172923; font: 16px/1.5 "DM Sans", system-ui, sans-serif }
+main { max-width: 1540px; margin: auto; padding: 48px clamp(18px, 4vw, 64px) }
+header { max-width: 760px }
+h1 { margin: .2em 0; font-size: clamp(36px, 5vw, 68px); line-height: 1.03; letter-spacing: -.055em }
+.brand { font-weight: 750 }
+header > p:last-child { color: #435149; max-width: 66ch }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 20px 0; margin-top: 24px; border-block: 1px solid #c9cfc5 }
+.picker, button { display: inline-flex; align-items: center; justify-content: center; padding: 9px 16px; border-radius: 6px; border: 1px solid #aeb8ad; background: white; font: inherit; font-weight: 600; cursor: pointer }
+.picker { position: relative; overflow: hidden }
+.picker input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer }
+.picker:focus-within, :focus-visible { outline: 3px solid #307b91; outline-offset: 3px }
+.color { display: inline-flex; align-items: center; gap: 8px }
+.color input { width: 36px; height: 32px; padding: 2px; cursor: pointer }
+button { margin-left: auto; color: white; background: #1d4434 }
+button:disabled { background: #e4e6df; color: #59665d; cursor: default }
+.summary { display: flex; justify-content: space-between; gap: 8px; margin-top: 24px; color: #47574d; font-size: .9rem }
+#status:empty, .error:empty { display: none }
+#gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(185px, 100%), 1fr)); gap: 20px }
+h2 { font-size: 1rem; margin: 16px 0 8px }
+canvas { display: block; width: 100%; height: auto; border-radius: 8px; outline: 1px solid #0002 }
+.single { width: 100%; margin-top: 12px; font-size: .9rem }
+.headline { display: block; margin-top: 12px; font-size: .85rem; font-weight: 600 }
+textarea { width: 100%; padding: 8px; border-radius: 5px; border: 1px solid #aeb8ad; line-height: 1.4; font-family: inherit; font-size: 1rem; resize: vertical }
+.error { color: #8b241a; font-size: .9rem }
+@media (max-width: 600px) { main { padding-top: 24px } button { margin-left: 0 } }
