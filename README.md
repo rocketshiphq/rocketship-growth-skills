@@ -49,7 +49,6 @@ App Store Review Analysis downloads recent reviews from an App Store app ID usin
 |---|---|
 | [RocketShip website](https://www.rocketshiphq.com/tools/skills/) | The front door: catalogue, requirements, examples, articles and links to skill source/downloads |
 | This repository | Reusable `skills/<name>/` source, setup, references, examples, license and versioned release ZIPs (also retained in `dist/`) |
-| [Mission Control](https://missioncontrol.rocketshiphq.com/skills) | Connected team editions; public packages use your own files, tools and accounts |
 
 The existing [AI-driven creative pack](https://github.com/rocketshiphq/ai-driven-creatives-skill-pack), [account-audit runtime](https://github.com/rocketshiphq/meta-ads-account-audit) and [Mobile Growth MCP](https://www.rocketshiphq.com/mobile-growth-mcp/) retain their existing homes. This collection links them where relevant; it does not copy unrelated apps or private operations skills.
 
