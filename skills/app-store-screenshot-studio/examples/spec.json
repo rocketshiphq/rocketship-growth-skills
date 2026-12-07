@@ -1,0 +1,39 @@
+{
+  "canvas": [
+    1284,
+    2778
+  ],
+  "font": "fonts/BrandBold.ttf",
+  "frames": [
+    {
+      "source": "captures/01.png",
+      "headline": "Plan your\nnext trip",
+      "background": "#172923",
+      "text_color": "#FAFAFA"
+    },
+    {
+      "source": "captures/02.png",
+      "headline": "Pick your\nfirst stop",
+      "background": "#172923",
+      "text_color": "#FAFAFA"
+    },
+    {
+      "source": "captures/03.png",
+      "headline": "Save your\nfavorites",
+      "background": "#172923",
+      "text_color": "#FAFAFA"
+    },
+    {
+      "source": "captures/04.png",
+      "headline": "Map your\nroute",
+      "background": "#172923",
+      "text_color": "#FAFAFA"
+    },
+    {
+      "source": "captures/05.png",
+      "headline": "Share your\nitinerary",
+      "background": "#172923",
+      "text_color": "#FAFAFA"
+    }
+  ]
+}
