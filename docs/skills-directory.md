@@ -16,6 +16,13 @@ Share the [RocketShip skills catalogue](https://www.rocketshiphq.com/tools/skill
 | [App Store Review Analysis](../skills/app-store-review-analysis/) | Find customer language in reviews and turn it into creative test briefs. |
 | [AI Video Maker](../skills/ai-video-maker/) | Take an approved script through storyboard, generated scenes, and a finished story ad. |
 
+## Try a skill in your browser
+
+- [Try the Meta Scale Audit with sample data](https://www.rocketshiphq.com/skill-apps/meta-scale-audit/) or choose your own CSV exports.
+- [Build an App Store screenshot set](https://www.rocketshiphq.com/skill-apps/app-store-screenshot-studio/) from five portrait screenshots and short headlines.
+
+The source for both browser tools is in this repository’s [web directory](../web/). Each downloadable skill still works independently.
+
 ## Outside the folder
 
 | Public project | How it relates to the nine skills |

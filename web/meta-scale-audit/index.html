@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meta Scale Audit · RocketShip HQ</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main>
+<header><a href="https://www.rocketshiphq.com/tools/skills/">RocketShip HQ · Growth skills</a></header>
+<h1>Meta Scale Audit</h1>
+<p class="intro">See where your Meta budget goes before you raise spend. Compare ad freshness, creative formats, placements and age groups across months.</p>
+<section class="panel"><h2>Run your audit</h2>
+<p>Export three CSVs from Ads Manager for the same account, currency and dates. Use a monthly time breakdown. Six to twelve complete months work best.</p>
+<form id="inputs">
+<div class="files">
+<label>By ad <small>Ad name or ID, month, amount spent. Include the ad creation date and results if available.</small><input type="file" id="ads" accept=".csv,.tsv" multiple required></label>
+<label>By placement <small>Placement, month and amount spent. Include platform if available.</small><input type="file" id="placement" accept=".csv,.tsv" multiple required></label>
+<label>By age <small>Age, month and amount spent.</small><input type="file" id="age" accept=".csv,.tsv" multiple required></label>
+</div>
+<details><summary>Optional creative format mapping</summary><label>Format overrides <small>CSV with Ad ID or Ad name and Format. Use AIGC, UGC, Motion graphics or Static.</small><input type="file" id="formats" accept=".csv,.tsv"></label></details>
+<div class="actions"><button type="submit" id="run">Audit my exports</button><button type="button" class="secondary" id="sample">Try sample data</button></div></form>
+<p class="privacy">Your files stay in this browser tab. Starting an audit downloads the Python engine from jsDelivr. The sample uses six months of invented ad spend.</p>
+<div id="status" role="status" aria-live="polite"></div></section>
+<section id="result" hidden><div class="report-heading"><h2 id="report-title"></h2><nav aria-label="Download audit results"><a id="download-html" download="meta-scale-audit.html">Save report</a><a id="download-json" download="meta-scale-audit.json">Download data</a></nav></div><iframe title="Spend mix audit report" sandbox="allow-same-origin"></iframe></section>
+<footer><a href="https://github.com/rocketshiphq/rocketship-growth-skills/tree/main/skills/meta-scale-audit">Audit rules and source code</a></footer>
+</main></body></html>
