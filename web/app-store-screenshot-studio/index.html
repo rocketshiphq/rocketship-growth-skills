@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Store Screenshot Studio · RocketShip HQ</title>
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="studio.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand"><a href="https://www.rocketshiphq.com/tools/skills/">RocketShip HQ · Growth skills</a></p>
+      <h1>App Store Screenshot Studio</h1>
+      <p>Choose five portrait screenshots, edit their headlines, and download the gallery. Your images stay in this browser.</p>
+    </header>
+    <section aria-label="Gallery settings" class="toolbar">
+      <label class="picker">Choose screenshots<input id="batch" type="file" accept="image/png,image/jpeg,image/webp" multiple></label>
+      <label class="color">Background <input id="background" type="color" value="#172923"></label>
+      <label class="color">Headline <input id="ink" type="color" value="#fafafa"></label>
+      <button id="export" disabled>Download 5 PNGs (.zip)</button>
+    </section>
+    <div class="summary"><span id="count"></span><span>1284 × 2778 px each</span></div>
+    <p id="status" role="status"></p>
+    <div id="gallery"></div>
+  </main>
+  <template id="frame">
+    <article>
+      <h2></h2>
+      <canvas width="321" height="695"></canvas>
+      <label class="picker single"><span>Choose image</span><input type="file" accept="image/png,image/jpeg,image/webp"></label>
+      <label class="headline">Headline (two lines)<textarea rows="2" spellcheck="true"></textarea></label>
+      <p class="error" aria-live="polite"></p>
+    </article>
+  </template>
+</body>
+</html>
