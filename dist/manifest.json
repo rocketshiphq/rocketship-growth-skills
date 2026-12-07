@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "edition": "v1.1.0",
+  "edition": "v1.2.0",
   "skills": {
     "competitor-ad-analysis": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "source": "skills/competitor-ad-analysis",
       "zip": "dist/competitor-ad-analysis.zip",
-      "archive_sha256": "067418a2c2c25fc8c7cf06e820190eef07481faf2b57cb528bc4265ddfb6ad66",
+      "archive_sha256": "b9eb0b9a3fdf24156b5ae9d739d2f7ac1f99aa2037fa439e8aff918b2920fe6e",
       "files": {
         "LICENSE": "44d3df8941e78dfc9089422cf644ee93e7990b8bf7681478a7fbe794de9e415c",
-        "SETUP.md": "eae36d8a984510002be0eb5ecb6c53d0ea3e14752d38b5e2d832930d5474af3b",
-        "SKILL.md": "18777a3393f312620ef12912210072b5d11425415bff76d36d7a42ebddd8424c",
+        "SETUP.md": "ac763aa706c01e0173778b2cbc66586ec49e14e2bdf15c10cb61fb825a095151",
+        "SKILL.md": "68c6f89208ddcc36061c698036847e6bea2187aa8cc3cbaf897c2177aaf968a2",
         "env.example": "54ecae38ff48c90dd372d1a7b1382144d877bb2e4d43f1faecac136a3d26ba7b",
         "examples/import-manifest.json": "e28ad694d7f9c89e3af16c283358a02d5cfe8aa6a6ec74fff70a2ee634d0a100",
         "gallery.json": "2fa9915c135bdc1db768ec5941203606905ec7e5bf2e198ac27fb431e4d34ece",
         "references/research-method.md": "840c6dfddd3c69f115f565ecbf82699e8f549ad3dbd09086f7a80d97d2892986",
         "requirements.txt": "6a70b89a7560cf50cd63aab9cab5daca8ba48623c026dd9c70f5d16ed2384aa6",
-        "scripts/analyze.py": "4acc1a2395cc1984e6b1e15d68c324b02b40561974fabc52e2a91ab64c22501e",
+        "scripts/analyze.py": "0ee9cf3e033967c0a7b6e818c05a5f64b2843ce1a9d6e1019910824841d95747",
         "scripts/capture.py": "9c3523f87ca5b15d7b43092df8ee7764fa2710b4bc2efa410d076c1abd8f791c",
         "scripts/capture_engine.py": "2a2d610ceb103df39e3b41ed14c46bec97e13a6a4714507d53e3657cc3c8369b",
         "scripts/media.py": "354505d1b43a46b8e0d6ccdb0d165f73d09c6d144e7fad5e5945b3d98633ab15",
-        "scripts/report.py": "c18a2c9ca005a728cee8938d750cd351acaeca0faf5306ce2036a8e65e4713f6",
-        "scripts/setup.py": "6d1facf62c0175d8e3f9aeb1885e43548dd0cfbb71c6a3e612943d5048e41023",
-        "tests/test_analysis.py": "cc7dc920a7bd6657639e3c32c38b823d889af9213365816fb619847a0d4ed2be",
+        "scripts/report.py": "30e9f9f1372cfe008b60938678f357e6d30ac20f216d555e58c698a77eabbf64",
+        "scripts/setup.py": "06cfb5d4bea29862ce4baa55ae3720f59b340e55f4c54e245f1afd3d5229cc83",
+        "tests/test_analysis.py": "ee086fbc28b0cc4f2085a3b649f3c04a94bc153d4160128d611d87b7ea100c64",
         "tests/test_media.py": "ca194bc71c6ad3add6882a4f182fe062d5633e4ede7449c43433433728a6d62d",
         "tests/test_report.py": "8e372eee6a62fb13f24cc2ba4024b9258e77f13775bdb626c6268dc44d776f25",
-        "tests/test_setup.py": "f0630acb10133875cd71d56616f40db51bcc545832c2e9ceceb55c610192c617"
+        "tests/test_setup.py": "1113389c5cd50863dcb065878b41bafdff5e92f3d35611df7798b26b9d7e8440"
       }
     },
     "creative-from-winner": {
@@ -42,16 +42,15 @@
       }
     },
     "account-structure-audit": {
-      "version": "1.0.0",
+      "version": "2.0.0",
       "source": "skills/account-structure-audit",
       "zip": "dist/account-structure-audit.zip",
-      "archive_sha256": "908406d6762249d2d012d4a374a11cea3ab194ba2475518dfb3699920fd1d99f",
+      "archive_sha256": "7bf0275445cd948df14b888245c162aef0817eda7f36022d174d38551e4fe525",
       "files": {
         "LICENSE": "44d3df8941e78dfc9089422cf644ee93e7990b8bf7681478a7fbe794de9e415c",
-        "SETUP.md": "705d884f1f59fd29380209b8b830b2c3548490af845e4e220afc3b55b6247b05",
-        "SKILL.md": "4b9a24534b66b2f63276308ceed15e4054a0372d4db5860268260b3223ab4466",
-        "examples/synthetic-findings.md": "e1c9a010c3871e1edb8a933ccb09cf30f341bc1ebb0aedf63d9a2c37d81c8fd9",
-        "references/runtime-update.patch": "03e37f81f957c55db3417f667cf84821c5e888360d1b5b6708ae44852e29e8b2"
+        "SETUP.md": "287221b318a9dd6ff009d78218f3cc2ddddc6219faeb48078a38e50d5aaa1170",
+        "SKILL.md": "0696bd3ce25e78d1917ae332ba59809391001153dfff492fdd0654dd6fce6489",
+        "examples/synthetic-findings.md": "e1c9a010c3871e1edb8a933ccb09cf30f341bc1ebb0aedf63d9a2c37d81c8fd9"
       }
     },
     "humanizer": {
@@ -164,6 +163,41 @@
         "tests/test_generate.py": "780618811c7c55fc1e1032f33d010ae2c639077978b7e56d4258a3c38bbf75db",
         "tests/test_plan.py": "f8b4427b5846e81e34a77939a365919d984bc99588b0a8677ea113bff8cdcbbc",
         "tests/test_storyboard.py": "d7eaa3ff432b40a2161b51912592d02a50918f253bd2d4d5837abe5e230634c2"
+      }
+    },
+    "app-store-screenshot-studio": {
+      "version": "1.0.0",
+      "source": "skills/app-store-screenshot-studio",
+      "zip": "dist/app-store-screenshot-studio.zip",
+      "archive_sha256": "4c5bc8a7964603e6b8a4bc41c3f96c09f05812855db80a7329838af1f0f24a3e",
+      "files": {
+        "LICENSE": "7ca1c4102f1abd3e5c82e3db1443ab0a37db56261a488e338f72b89b15d007f6",
+        "SETUP.md": "5e1b6fa018cdea96cbe1ef5d072053eb4d98341bbe1df051141c73de8b3afa64",
+        "SKILL.md": "f84383766312d049d7f8dd73d90b6df6c7fa911f39ebdcd8f3bb72f96ea03bbd",
+        "examples/spec.json": "c19871d897e2a03f07077e7b285b452d687c8e7e0ec7630dc3f143d41b094b7d",
+        "requirements.txt": "53233e8dfbed17a27fb6404f34b68fe2a8d00d68c743c4e6f4ac073b2833bab2",
+        "scripts/render.py": "6467993efe8f024d660a4c75fca7625f0053e8fde0cf4ed57185ee2d62f28fd9"
+      }
+    },
+    "meta-scale-audit": {
+      "version": "1.0.0",
+      "source": "skills/meta-scale-audit",
+      "zip": "dist/meta-scale-audit.zip",
+      "archive_sha256": "de41700012612bc6f4e33ad86399c6748c51561095fb3c367fa66bfd64bf9165",
+      "files": {
+        "LICENSE": "7ca1c4102f1abd3e5c82e3db1443ab0a37db56261a488e338f72b89b15d007f6",
+        "SETUP.md": "7e21eee3a7aee8f149ca210789601da40b7c2855bca20100d7514e67913a93df",
+        "SKILL.md": "b9522de1db9319c10de45254506e0e5f621f84c7f35957af7b3b74fee581944e",
+        "scripts/gemini_report.py": "bb3a35013573f399d4ba69767de0b74d63977f0dc65166e40b864c5ae3dee498",
+        "scripts/meta_api_pull.py": "ef036c32b728c0b75452526d2518a90d75984144dac24906c4dca16352e6b937",
+        "scripts/meta_scale_audit.py": "0f085ba4bcb63b7156f2c6dc8742307beb41ab0a19dddf4d001605b30d78bf05",
+        "tests/fixtures/ads_by_month.csv": "dbcc2ffeda917496265adf1f841185e94e46d91f78cbc245edde0b3e3a315093",
+        "tests/fixtures/age_by_month.csv": "37373baf61887988f290b87f05b07281a51139da5b4931cd593257fb2f4bd0f7",
+        "tests/fixtures/placement_by_month.csv": "90b02c0759d194aaf96d89cc2257373cc03cd97eab4911df5f31bc8fdda8c2d8",
+        "tests/make_fixtures.py": "947675892515aa603324a149822390e46d05e88ee628d6d0203721aa12586134",
+        "tests/test_gemini_report.py": "90aa22a411408283ae576ebc1961c67a3aa5ca967abdb99158f27789426fab0a",
+        "tests/test_meta_api_pull.py": "9327c71ea7c6eee7f16e9fb6423a2e412e7e4306d8d5668d7859d459b93787b2",
+        "tests/test_meta_scale_audit.py": "a7494b6c8c24918924c0a7c8acf65b59c12ac05ccc605c5dcc75c2e424b3ca9a"
       }
     }
   }
