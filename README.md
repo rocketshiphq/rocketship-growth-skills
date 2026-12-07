@@ -4,6 +4,8 @@ Practical app-growth workflows for your AI assistant: competitor research, custo
 
 Browse the [RocketShip skills catalogue](https://www.rocketshiphq.com/tools/skills/) for examples, requirements and downloads. Each skill ZIP is available from [the public release](https://github.com/rocketshiphq/rocketship-growth-skills/releases/latest), with no GitHub account required to download.
 
+For a shareable list of all nine skills and the related projects maintained elsewhere, see [Where to find RocketShip’s public growth skills](docs/skills-directory.md).
+
 These are free skill folders. Supply your own files, assistant and any account access or provider keys a workflow requires. RocketShip accounts and client data are not included.
 
 | Skill | What it does | What you supply |
