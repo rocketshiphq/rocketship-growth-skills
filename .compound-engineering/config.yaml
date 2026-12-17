@@ -1,0 +1,18 @@
+autonomous_profile: "hands-off"
+autonomous_motions: ["main-red", "bugs", "backlog", "stack"]
+autonomous_landing: "pull-request"
+autonomous_ci: "if-running"
+autonomous_trusted_authors: ["fortytwode"]
+autonomous_open_pr_cap: 5
+autonomous_checks:
+  - run: bash -c 'set -eu; t=$(mktemp -d /tmp/afg.XXXXXX); trap '"'"'rm -rf "$t"'"'"' EXIT; mkdir "$t/home" "$t/tmp"; export HOME="$t/home" CFFIXED_USER_HOME="$t/home" TMPDIR="$t/tmp"; python3.12 -m venv "$t/venv"; "$t/venv/bin/python" -m pip install --disable-pip-version-check pytest openpyxl -r skills/competitor-ad-analysis/requirements.txt -r skills/video-to-video/requirements.txt; command -v ffmpeg; command -v ffprobe; for skill in ai-video-maker app-store-review-analysis competitor-ad-analysis meta-scale-audit video-to-video; do "$t/venv/bin/python" -B -m pytest -q -rs "skills/$skill/tests"; done'
+  - run: bash -c 'set -eu; t=$(mktemp -d /tmp/afg.XXXXXX); trap '"'"'rm -rf "$t"'"'"' EXIT; mkdir "$t/home" "$t/tmp"; export HOME="$t/home" CFFIXED_USER_HOME="$t/home" TMPDIR="$t/tmp"; python3.12 -m venv "$t/venv"; "$t/venv/bin/python" -m pip install --disable-pip-version-check PyYAML; "$t/venv/bin/python" -B -c '"'"'exec("from hashlib import sha256\nfrom pathlib import Path\nfrom zipfile import ZipFile\nimport json, re, subprocess\nfrom urllib.parse import unquote, urlsplit\nimport yaml\n\nmanifest = json.loads(Path('"'"'"'"'"'"'"'"'dist/manifest.json'"'"'"'"'"'"'"'"').read_text())\nassert manifest['"'"'"'"'"'"'"'"'skills'"'"'"'"'"'"'"'"']\nfor name, spec in manifest['"'"'"'"'"'"'"'"'skills'"'"'"'"'"'"'"'"'].items():\n    root, archive = Path(spec['"'"'"'"'"'"'"'"'source'"'"'"'"'"'"'"'"']), Path(spec['"'"'"'"'"'"'"'"'zip'"'"'"'"'"'"'"'"'])\n    assert sha256(archive.read_bytes()).hexdigest() == spec['"'"'"'"'"'"'"'"'archive_sha256'"'"'"'"'"'"'"'"'], archive\n    with ZipFile(archive) as zipped:\n        for rel, digest in spec['"'"'"'"'"'"'"'"'files'"'"'"'"'"'"'"'"'].items():\n            assert sha256((root / rel).read_bytes()).hexdigest() == digest, root / rel\n            entries = [item for item in zipped.namelist() if item in (rel, f'"'"'"'"'"'"'"'"'{name}/{rel}'"'"'"'"'"'"'"'"')]\n            assert len(entries) == 1 and sha256(zipped.read(entries[0])).hexdigest() == digest, (archive, rel)\n    path = root / '"'"'"'"'"'"'"'"'SKILL.md'"'"'"'"'"'"'"'"'\n    parts = path.read_text().split('"'"'"'"'"'"'"'"'---'"'"'"'"'"'"'"'"', 2)\n    assert len(parts) == 3 and not parts[0], path\n    header = yaml.safe_load(parts[1])\n    assert isinstance(header, dict) and all(isinstance(header.get(key), str) and header[key].strip() for key in ('"'"'"'"'"'"'"'"'name'"'"'"'"'"'"'"'"', '"'"'"'"'"'"'"'"'description'"'"'"'"'"'"'"'"')), path\n\nfor raw in subprocess.check_output(['"'"'"'"'"'"'"'"'git'"'"'"'"'"'"'"'"','"'"'"'"'"'"'"'"'ls-files'"'"'"'"'"'"'"'"','"'"'"'"'"'"'"'"'-z'"'"'"'"'"'"'"'"','"'"'"'"'"'"'"'"'*.md'"'"'"'"'"'"'"'"']).split(b'"'"'"'"'"'"'"'"'\\0'"'"'"'"'"'"'"'"'):\n    if not raw:\n        continue\n    p = Path(raw.decode())\n    for link in re.findall(r'"'"'"'"'"'"'"'"'\\]\\(([^ )]+)\\)'"'"'"'"'"'"'"'"', p.read_text()):\n        u = urlsplit(link)\n        if not (u.scheme or u.netloc) and u.path:\n            assert (p.parent / unquote(u.path)).exists(), (p, link)\n\n")'"'"''
+autonomous_overrides:
+  - motion: main-red
+    max: report
+  - motion: bugs
+    max: report
+  - motion: backlog
+    max: report
+  - motion: stack
+    max: report
